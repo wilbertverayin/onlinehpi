@@ -1,0 +1,13 @@
+# OnlineHPI
+
+> OnlineHPI is a guided chat that asks about your pain and symptoms and prepares a summary to bring to your clinic visit.
+
+For patients getting ready for a clinic visit.
+It does not give a diagnosis or medical advice. Nothing is stored: answers stay on the device and are lost when the page is closed or refreshed.
+In an emergency, go to the nearest emergency room instead of using this tool.
+
+## Pages
+- [OnlineHPI](https://onlinehpi.visibleclinic.com/): The symptom history chat
+
+## Related
+- [Visible Clinic](https://visibleclinic.com/): Websites and digital tools for independent clinics in the Philippines
